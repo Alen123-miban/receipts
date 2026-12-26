@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipe Finder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="hero">
+        <p>ՔՈ ԽՈՀԱՆՈՑԸ • ՔՈ ԳԱՂԱՓԱՐՆԵՐԸ</p>
+        <h1>Ի՞նչ պատրաստեմ այսօր։</h1>
+        <p>Գրիր՝ ինչ մթերքներ ունես տանը,
+        իսկ մենք կառաջարկենք համեղ բաղադրատոմսեր։</p>
+    </div>
+</header>
+
+<main>
+    <section class="search-box">
+        <h2>Սկսենք քո սառնարանից</h2>
+
+        <p>Նշիր տանը եղած մթերքները՝ ստորակետերով բաժանելով։</p>
+
+        <textarea id="ingredients"
+        placeholder="Օրինակ՝ ձու, կարտոֆիլ, լոլիկ, պանիր..."></textarea>
+
+        <button onclick="findRecipes()">
+            Գտնել բաղադրատոմսեր ↗
+        </button>
+
+        <button class="all-btn" onclick="showAllRecipes()">
+            Ցուցադրել բոլոր 50-ը
+        </button>
+
+        <input type="text" id="search"
+        placeholder="Փնտրել ուտեստ..."
+        oninput="searchRecipes()">
+    </section>
+
+    <section class="recipes-section">
+        <h2>Համեղ գաղափարներ 🍽️</h2>
+        <p id="count">Ընտրիր մթերքները՝ առաջարկներ ստանալու համար։</p>
+
+        <div class="recipe-grid" id="recipeList"></div>
+    </section>
+</main>
+
+<div id="modal" class="modal">
+    <div class="modal-content">
+        <button class="close" onclick="closeModal()">×</button>
+        <div id="recipeDetails"></div>
+    </div>
+</div>
+
+<footer>
+    Պատրաստված է սիրով ❤️
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
